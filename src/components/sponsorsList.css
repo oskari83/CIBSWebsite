@@ -1,155 +1,80 @@
-.sponsor-box{
+.sponsor-logo-link{
 	display: flex;
-	width: 48%;
-	height: 150px;
 	align-items: center;
-	justify-content: space-between;
-}
-
-.sponsor-image{
-	width: 48%;
+	justify-content: center;
+	width: 220px;
 	height: 80px;
-	display: flex;
-	align-items: center;
-	justify-content: center;
-	position: relative;
-	overflow: hidden;
-	object-fit: cover;
+	padding: 8px 12px;
+	box-sizing: border-box;
+	background-color: transparent;
 	cursor: pointer;
+	transition: opacity 0.2s ease, transform 0.2s ease;
 }
 
-.sponsor-image-brain{
-	width: 45%;
-	height: 100px;
-	display: flex;
-	margin-left: 10px;
-	align-items: center;
-	justify-content: center;
-	position: relative;
-	overflow: hidden;
-	object-fit: cover;
-	cursor: pointer;
+.sponsor-logo-link:hover{
+	opacity: 0.8;
+	transform: translateY(-2px);
 }
 
-.sponsor-image-dragon{
-	width: 40%;
-	height: 60px;
-	display: flex;
-	align-items: center;
-	justify-content: center;
+.sponsor-logo-inner{
 	position: relative;
-	overflow: hidden;
-	object-fit: cover;
-	cursor: pointer;
-	margin-left: 20px;
-}
-
-.sponsor-image-fe{
-	width: 40%;
-	height: 60px;
-	display: flex;
-	align-items: center;
-	justify-content: center;
-	position: relative;
-	overflow: hidden;
-	object-fit: cover;
-	cursor: pointer;
-	margin-left: 20px;
-}
-
-.sponsor-image-appian{
-	width: 52%;
-	height: 60px;
-	display: flex;
-	align-items: center;
-	justify-content: center;
-	position: relative;
-	overflow: hidden;
-	object-fit: cover;
-	cursor: pointer;
-}
-
-.sponsor-image-rothesay{
-	width: 55%;
-	height: 60px;
-	display: flex;
-	align-items: center;
-	justify-content: center;
-	position: relative;
-	overflow: hidden;
-	object-fit: cover;
-	cursor: pointer;
-}
-
-.sponsor-text{
-	display: flex;
-	align-items: center;
-	justify-content: center;
-	width: 45%;
+	width: 100%;
 	height: 100%;
-	font-family: "WorkSansRegular";
-	font-size: 12px;
-	text-align: justify;
-	color: rgb(40, 40, 40);
-}
-
-.sponsor-text2{
-	display: flex;
-	align-items: center;
-	justify-content: center;
-	width: 45%;
-	height: 100%;
-	font-family: "WorkSansRegular";
-	text-align: justify;
-	font-size: 12px;
-	color: rgb(40, 40, 40);
 }
 
 .sponsors-box-outer-gold {
-    display: flex;
+	display: flex;
 	width: calc(100% - 80px);
 	margin-left: 40px;
 	margin-right: 40px;
 	flex-wrap: wrap;
-	justify-content: space-between;
+	align-items: center;
+	justify-content: center;
+	gap: 28px 48px;
 	margin-bottom: 50px;
 }
 
 .sponsors-box-outer-platinum {
-    display: flex;
+	display: flex;
 	width: calc(100% - 80px);
 	margin-left: 40px;
 	margin-right: 40px;
 	flex-wrap: wrap;
-	justify-content: space-between;
+	align-items: center;
+	justify-content: center;
+	gap: 28px 48px;
 	margin-bottom: 20px;
 }
 
 .sponsors-box-outer-silver {
-    display: flex;
+	display: flex;
 	width: calc(100% - 80px);
 	margin-left: 40px;
 	margin-right: 40px;
 	flex-wrap: wrap;
-	justify-content: space-between;
+	align-items: center;
+	justify-content: center;
+	gap: 28px 48px;
 	margin-bottom: 50px;
 }
 
 .sponsors-box-outer-bronze {
-    display: flex;
+	display: flex;
 	width: calc(100% - 80px);
 	margin-left: 40px;
 	margin-right: 40px;
 	flex-wrap: wrap;
-	justify-content: space-between;
+	align-items: center;
+	justify-content: center;
+	gap: 28px 48px;
 	margin-bottom: 50px;
 }
 
 .platinum-sponsors-name {
 	width: calc(100% - 80px);
-    margin-left: 40px;
-    margin-right: 40px;
-    margin-bottom: 10px;
+	margin-left: 40px;
+	margin-right: 40px;
+	margin-bottom: 10px;
 	font-family: "WorkSansSB";
 	color: rgb(47, 47, 47);
 	display: flex;
@@ -159,9 +84,9 @@
 
 .gold-sponsors-name {
 	width: calc(100% - 80px);
-    margin-left: 40px;
-    margin-right: 40px;
-    margin-bottom: 10px;
+	margin-left: 40px;
+	margin-right: 40px;
+	margin-bottom: 10px;
 	font-family: "WorkSansSB";
 	color: rgb(47, 47, 47);
 	display: flex;
@@ -171,9 +96,9 @@
 
 .silver-sponsors-name {
 	width: calc(100% - 80px);
-    margin-left: 40px;
-    margin-right: 40px;
-    margin-bottom: 10px;
+	margin-left: 40px;
+	margin-right: 40px;
+	margin-bottom: 10px;
 	font-family: "WorkSansSB";
 	color: rgb(47, 47, 47);
 	display: flex;
@@ -183,9 +108,9 @@
 
 .bronze-sponsors-name {
 	width: calc(100% - 80px);
-    margin-left: 40px;
-    margin-right: 40px;
-    margin-bottom: 10px;
+	margin-left: 40px;
+	margin-right: 40px;
+	margin-bottom: 10px;
 	font-family: "WorkSansSB";
 	color: rgb(47, 47, 47);
 	display: flex;
@@ -194,59 +119,36 @@
 }
 
 @media (max-width: 770px) {
-	.sponsor-box{
-		width: 100%;
-	}
-
-	.sponsor-image {
-		height: 100px;
-	}
-	
-	.sponsors-box-outer-gold {
-		flex-direction: column;
-	}
-
-	.sponsors-box-outer-platinum {
-		flex-direction: column;
-	}
-
-	.sponsors-box-outer-silver {
-		flex-direction: column;
-	}
-
+	.sponsors-box-outer-gold,
+	.sponsors-box-outer-platinum,
+	.sponsors-box-outer-silver,
 	.sponsors-box-outer-bronze {
-		flex-direction: column;
+		gap: 20px 32px;
 	}
-}
 
-@media (max-width: 714px) {
-	.sponsor-image {
-		height: 90px;
+	.sponsor-logo-link {
+		width: 190px;
+		height: 72px;
 	}
 }
 
 @media (max-width: 610px) {
-	.sponsor-image {
-		height: 80px;
-	}
-
-	.sponsor-text2 {
-		font-size: 10px;
-	}
-
-	.sponsor-text {
-		font-size: 10px;
-	}
-}
-
-@media (max-width: 514px) {
-	.sponsor-image {
-		height: 60px;
+	.sponsor-logo-link {
+		width: 165px;
+		height: 64px;
 	}
 }
 
 @media (max-width: 432px) {
-	.sponsor-image {
-		height: 50px;
+	.sponsors-box-outer-gold,
+	.sponsors-box-outer-platinum,
+	.sponsors-box-outer-silver,
+	.sponsors-box-outer-bronze {
+		gap: 16px 20px;
+	}
+
+	.sponsor-logo-link {
+		width: 140px;
+		height: 54px;
 	}
 }
